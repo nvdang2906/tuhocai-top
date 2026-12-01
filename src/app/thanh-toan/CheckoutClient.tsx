@@ -20,6 +20,7 @@ import {
   Zap,
   KeyRound,
   X,
+  Sparkles,
 } from 'lucide-react';
 
 interface CheckoutClientProps {
@@ -428,6 +429,18 @@ export default function CheckoutClient({ initialProduct }: CheckoutClientProps) 
             <ShieldCheck className="w-4 h-4 flex-shrink-0 text-emerald-600" />
             <span>Kích hoạt tự động vào Kho Của Tôi & hướng dẫn chi tiết</span>
           </div>
+
+          {product.price > 0 && (
+            <div className="p-3.5 rounded-xl bg-amber-500/10 border-2 border-amber-500/30 text-amber-900 dark:text-amber-300 text-xs space-y-1.5 shadow-xs">
+              <div className="flex items-center gap-2 font-bold">
+                <Sparkles className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
+                <span className="font-mono uppercase text-[11px]">🎁 ĐẶC QUYỀN TẶNG KÈM (0đ):</span>
+              </div>
+              <p className="text-[11px] leading-relaxed">
+                Tặng kèm trọn bộ <strong>Bách Khoa Toàn Thư 300 Prompt AI Cầm Tay Chỉ Việc — Đa Ngành Nghề</strong> (Trị giá 499.000đ) tự động mở khóa vào tài khoản của bạn!
+              </p>
+            </div>
+          )}
         </div>
 
         {/* Right Column: Checkout Form / VietQR / Success */}
@@ -850,6 +863,29 @@ export default function CheckoutClient({ initialProduct }: CheckoutClientProps) 
               </div>
 
               <div className="space-y-3 pt-2">
+                {downloadUrl && downloadUrl.startsWith('/downloads/') && (
+                  <a
+                    href={downloadUrl}
+                    download
+                    className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm shadow-xl shadow-emerald-950/25 transition-all active:scale-[0.98]"
+                  >
+                    <Download className="w-5 h-5" />
+                    <span>Tải File Giáo Trình (.docx) Ngay</span>
+                  </a>
+                )}
+
+                {downloadUrl && downloadUrl.includes('7-ngay-lam-quen-ai') && (
+                  <a
+                    href="/downloads/7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-md transition-all active:scale-[0.98]"
+                  >
+                    <Download className="w-4 h-4" />
+                    <span>Xem & Tải Bản PDF (.pdf)</span>
+                  </a>
+                )}
+
                 <button
                   type="button"
                   onClick={handleNavigateToCourse}

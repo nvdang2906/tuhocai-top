@@ -879,9 +879,10 @@ export default function AffiliateClient() {
                 <div className="flex flex-wrap gap-2">
                   {[
                     { label: 'Kho Sản Phẩm & Skill', path: '/san-pham' },
+                    { label: 'Bách Khoa 300 Prompt 0đ (Hút Lead Siêu Tốc)', path: '/san-pham/300-prompt-ai-cam-tay-chi-viec-da-nganh-nghe' },
                     { label: 'Workflow n8n Tự Động Hóa', path: '/san-pham?cat=workflow' },
                     { label: 'Bộ Skill & Trợ Lý AI', path: '/san-pham?cat=skill' },
-                    { label: 'Quà Tặng Miễn Phí (Free Leads)', path: '/#tai-lieu-free' },
+                    { label: 'Quà Tặng 7 Ngày Học AI', path: '/san-pham/7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau' },
                     { label: 'Bài Viết Chia Sẻ Kiến Thức', path: '/bai-viet' },
                   ].map((preset) => (
                     <button
@@ -1034,17 +1035,17 @@ Mua xong dùng ngay, không cần biết code vẫn setup được trong 15 phú
                       Gửi tin nhắn 1-1 hoặc tặng quà trong Group
                     </h4>
                     <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-mono whitespace-pre-wrap bg-white dark:bg-slate-900 p-3 rounded-xl border border-slate-200 dark:border-slate-800 max-h-56 overflow-y-auto">
-{`Chào bạn! Bên Tự Học AI đang mở tặng miễn phí bộ tài liệu Prompt thương mại và kịch bản video AI thực chiến cực hay.
+{`Chào bạn! Bên Tự Học AI (anh Nguyễn Đăng) đang mở tặng miễn phí Bách Khoa Toàn Thư 300 Prompt AI Cầm Tay Chỉ Việc — Đa Ngành Nghề (Doanh nghiệp, Marketing, Bán hàng, Spa, BĐS & Văn phòng).
 
-Bạn bấm vào link này để tải ngay miễn phí nhé (hoàn toàn 0đ):
-https://www.tuhocai.top/#tai-lieu-free?ref=${statsData?.partner?.code || searchCode || 'dangai'}
+Bạn bấm vào link này để tải file Word + PDF miễn phí ngay nhé (hoàn toàn 0đ):
+https://www.tuhocai.top/san-pham/300-prompt-ai-cam-tay-chi-viec-da-nganh-nghe?ref=${statsData?.partner?.code || searchCode || 'dangai'}
 
-Nếu cần setup hệ thống tự động hóa n8n bán hàng thì bên đó cũng có sẵn template dùng luôn rất tiện ạ!`}
+Tài liệu có sẵn câu lệnh chỉ việc copy-paste thay thông tin là ra kết quả ngay cực tiện ạ!`}
                     </p>
                   </div>
                   <button
                     onClick={() => {
-                      const text = `Chào bạn! Bên Tự Học AI đang mở tặng miễn phí bộ tài liệu Prompt thương mại và kịch bản video AI thực chiến cực hay.\n\nBạn bấm vào link này để tải ngay miễn phí nhé (hoàn toàn 0đ):\nhttps://www.tuhocai.top/#tai-lieu-free?ref=${statsData?.partner?.code || searchCode || 'dangai'}\n\nNếu cần setup hệ thống tự động hóa n8n bán hàng thì bên đó cũng có sẵn template dùng luôn rất tiện ạ!`;
+                      const text = `Chào bạn! Bên Tự Học AI (anh Nguyễn Đăng) đang mở tặng miễn phí Bách Khoa Toàn Thư 300 Prompt AI Cầm Tay Chỉ Việc — Đa Ngành Nghề (Doanh nghiệp, Marketing, Bán hàng, Spa, BĐS & Văn phòng).\n\nBạn bấm vào link này để tải file Word + PDF miễn phí ngay nhé (hoàn toàn 0đ):\nhttps://www.tuhocai.top/san-pham/300-prompt-ai-cam-tay-chi-viec-da-nganh-nghe?ref=${statsData?.partner?.code || searchCode || 'dangai'}\n\nTài liệu có sẵn câu lệnh chỉ việc copy-paste thay thông tin là ra kết quả ngay cực tiện ạ!`;
                       navigator.clipboard.writeText(text);
                       setCopiedTemplateIdx(2);
                       setTimeout(() => setCopiedTemplateIdx(null), 2500);

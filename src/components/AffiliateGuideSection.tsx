@@ -181,10 +181,10 @@ export default function AffiliateGuideSection({
                 Lấy Link Ref & Mẫu Bài Viết
               </h4>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                Vào tab <strong>Bảng Điều Khiển</strong> hoặc <strong>Media Kit</strong> để sao chép link cá nhân. Bạn có thể lấy link Trang chủ, link từng Khóa học hoặc link tặng <strong>Tài liệu 0đ</strong> để hút khách.
+                Vào tab <strong>Bảng Điều Khiển</strong> hoặc <strong>Media Kit</strong> để sao chép link cá nhân. Bạn có thể lấy link Trang chủ, link từng Khóa học hoặc link tặng <strong>Bách Khoa 300 Prompt AI (0đ)</strong> để hút lead siêu tốc.
               </p>
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-black/30 border border-slate-200 dark:border-white/10 text-xs text-slate-600 dark:text-slate-400">
-                📁 <em>Tự Học AI có sẵn 100% kịch bản video TikTok, bài Facebook & tin nhắn Zalo.</em>
+                📁 <em>Tự Học AI có sẵn kịch bản tặng Bách Khoa 300 Prompt AI, video TikTok, bài Facebook & tin nhắn Zalo.</em>
               </div>
             </div>
 

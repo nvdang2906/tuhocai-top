@@ -222,23 +222,40 @@ export default function InlineLeadForm({ initialResource, settings }: InlineLead
                 </p>
               </div>
 
-              {/* 2 Nút Hành Động Trực Tiếp */}
-              <div className="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3">
+              {/* Nút Hành Động Trực Tiếp */}
+              <div className="pt-1 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
                 <a
                   href={downloadUrl}
+                  download={downloadUrl.endsWith('.docx') ? '7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.docx' : undefined}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-slate-900 font-bold text-sm hover:bg-slate-100 shadow-xl transition-all"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white text-slate-900 font-bold text-sm hover:bg-slate-100 shadow-xl transition-all active:scale-[0.98]"
                 >
                   <Download className="w-4 h-4 text-emerald-600" />
-                  <span>Mở Link Google Drive Tải Về</span>
+                  <span>
+                    {downloadUrl.includes('google.com')
+                      ? 'Mở Link Google Drive Tải Về'
+                      : 'Tải Giáo Trình Word (.docx)'}
+                  </span>
                 </a>
+
+                {downloadUrl.includes('7-ngay-lam-quen-ai') && (
+                  <a
+                    href="/downloads/7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-xl transition-all active:scale-[0.98]"
+                  >
+                    <Download className="w-4 h-4 text-white" />
+                    <span>Xem & Tải Bản PDF (.pdf)</span>
+                  </a>
+                )}
 
                 <a
                   href={zaloGroup}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-xl transition-all"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-xl transition-all active:scale-[0.98]"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>Vào Nhóm Zalo Nhận Hỗ Trợ 1-1</span>

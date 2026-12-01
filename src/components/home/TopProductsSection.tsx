@@ -52,6 +52,7 @@ export default function TopProductsSection({ products }: TopProductsSectionProps
       product: officeProd,
       outcome: 'Ứng dụng AI vào soạn thảo văn bản, viết email đối tác, tóm tắt biên bản họp và xử lý dữ liệu Sheets trong 5 phút.',
       highlights: [
+        '🎁 Tặng kèm Trọn Bộ 300 Prompt AI Đa Ngành (Trị giá 499k)',
         '50+ prompt thực chiến cho công việc hành chính & văn phòng',
         'Cẩm nang hướng dẫn sử dụng ChatGPT, Claude & Gemini',
         'Cam kết hoàn tiền 100% trong 7 ngày nếu không hài lòng',
@@ -66,6 +67,7 @@ export default function TopProductsSection({ products }: TopProductsSectionProps
       product: comboVideo,
       outcome: 'Tự sản xuất chuỗi video ngắn bán hàng và xây kênh thương hiệu từ 1 bức ảnh tĩnh duy nhất.',
       highlights: [
+        '🎁 Tặng kèm Trọn Bộ 300 Prompt AI Đa Ngành (Trị giá 499k)',
         'Khóa học Video AI từ 1 ảnh (cập nhật mới)',
         'Quy trình kịch bản Mini Drama hút khách',
         'Kho 100+ prompt FLUX thương mại (cho phép dùng tạo ảnh thương mại)',
@@ -80,6 +82,7 @@ export default function TopProductsSection({ products }: TopProductsSectionProps
       product: comboAuto,
       outcome: 'Tự động hóa hoàn toàn việc đăng bài đa kênh và chăm sóc khách hàng, tối ưu thời gian vận hành.',
       highlights: [
+        '🎁 Tặng kèm Trọn Bộ 300 Prompt AI Đa Ngành (Trị giá 499k)',
         'Workflow n8n auto-post Facebook, Zalo, WordPress',
         'Tự động đồng bộ leads vào Google Sheets & Email',
         'Kèm file hướng dẫn cài đặt self-host trên VPS',

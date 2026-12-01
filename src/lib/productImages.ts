@@ -13,6 +13,8 @@ export function getProductCover(product: {
   }
 
   const pidMap: Record<string, string> = {
+    'GIFT-300PROMPT-AI': '/images/products/300-prompt-ai-da-nganh.svg',
+    'GIFT-7NGAY-AI': '/images/products/7-ngay-lam-quen-ai.svg',
     'COMBO-VIDEO-299': '/sites/tuhocai-top/landing/video-vip/ket-qua-video.jpg',
     'COMBO-AUTO-349': '/images/n8n-workflow-demo.jpg',
     'PACK-OFFICE-069': '/images/products/skill-claude.svg',

@@ -22,9 +22,12 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 function getProductChecklist(p: Product) {
+  const isPaid = (p.price || 0) > 0;
+  const bonusItem = isPaid ? ['🎁 ĐẶC QUYỀN HÔM NAY: Tặng kèm Trọn Bộ 300 Prompt AI Đa Ngành Cầm Tay Chỉ Việc (Trị giá 499.000đ)'] : [];
   const text = `${p.pid} ${p.slug} ${p.name}`.toLowerCase();
   if (text.includes('combo-video') || text.includes('video-ai') || p.pid === 'COMBO-VIDEO-299') {
     return [
+      ...bonusItem,
       'Trọn bộ khóa học & video hướng dẫn tạo Video AI từ 1 ảnh tĩnh',
       'Quy trình viết kịch bản Mini Drama gia đình thu hút người xem',
       'Kho 100+ prompt FLUX thương mại (được phép dùng tạo ảnh cho cá nhân & kinh doanh)',
@@ -33,6 +36,7 @@ function getProductChecklist(p: Product) {
   }
   if (text.includes('pack-office') || text.includes('van-phong') || p.pid === 'PACK-OFFICE-069') {
     return [
+      ...bonusItem,
       '50+ prompt thực chiến cho công việc văn phòng: soạn email, biên bản họp & báo cáo',
       'Cẩm nang kết hợp ChatGPT, Claude & Gemini giải phóng thời gian làm việc mỗi ngày',
       'Cập nhật prompt và kỹ năng mới định kỳ trọn đời không thu phụ phí',
@@ -41,6 +45,7 @@ function getProductChecklist(p: Product) {
   }
   if (text.includes('n8n') || text.includes('auto') || text.includes('workflow')) {
     return [
+      ...bonusItem,
       'File JSON workflow n8n hoàn chỉnh, import 1 click là chạy',
       'Tài liệu & Video hướng dẫn cấu hình kết nối API từng bước',
       'Cập nhật miễn phí các bản nâng cấp và sửa lỗi trọn đời',
@@ -48,6 +53,7 @@ function getProductChecklist(p: Product) {
     ];
   }
   return [
+    ...bonusItem,
     'Tài liệu và file mẫu hướng dẫn chi tiết từng bước cho người mới',
     'Cập nhật tài nguyên mới định kỳ trọn đời không phát sinh chi phí',
     'Chính sách hoàn tiền 100% trong 7 ngày nếu không đúng mô tả',
@@ -238,15 +244,30 @@ export default async function ProductDetailPage({
             {/* Nút Hành Động Chính */}
             <div>
               {isFree ? (
-                <a
-                  href={product.download_url || '#'}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2.5 py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-base shadow-lg shadow-emerald-950/20 transition-all hover:scale-[1.01] active:scale-[0.98]"
-                >
-                  <Download className="w-5 h-5" />
-                  <span>Tải Về Ngay (0đ)</span>
-                </a>
+                <div className="space-y-2.5">
+                  <a
+                    href={product.download_url || '#'}
+                    download={product.download_url?.endsWith('.docx') ? '7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.docx' : undefined}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2.5 py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-base shadow-lg shadow-emerald-950/20 transition-all hover:scale-[1.01] active:scale-[0.98]"
+                  >
+                    <Download className="w-5 h-5" />
+                    <span>Tải File Giáo Trình (.docx)</span>
+                  </a>
+
+                  {product.preview_url && (
+                    <a
+                      href={product.preview_url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2.5 py-3 px-6 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-md transition-all active:scale-[0.98]"
+                    >
+                      <Download className="w-4 h-4" />
+                      <span>Xem & Tải Bản PDF (.pdf)</span>
+                    </a>
+                  )}
+                </div>
               ) : (
                 <Link
                   href={`/thanh-toan?product=${product.pid}`}

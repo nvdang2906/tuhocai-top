@@ -76,6 +76,15 @@ export async function PUT(req: Request) {
           'INSERT IGNORE INTO user_library (id, user_id, product_id, order_id) VALUES (?, ?, ?, ?)',
           [randomUUID(), userId, order.product_id, order.id]
         );
+
+        // Tự động kích hoạt Quà tặng kèm: Bộ 300 Prompt AI Đa Ngành cho mọi đơn hàng thành công
+        const bonusProds = await query<any>('SELECT id FROM products WHERE pid = ? LIMIT 1', ['GIFT-300PROMPT-AI']);
+        if (bonusProds.length > 0) {
+          await execute(
+            'INSERT IGNORE INTO user_library (id, user_id, product_id, order_id) VALUES (?, ?, ?, ?)',
+            [randomUUID(), userId, bonusProds[0].id, order.id]
+          );
+        }
       }
 
       // Automatically send delivery email to customer with secret download link

@@ -66,6 +66,7 @@ export default async function Footer() {
           <h4 className="text-sm font-semibold text-slate-900 dark:text-white uppercase tracking-wider mb-3 font-mono">Tài nguyên AI</h4>
           <ul className="space-y-2 text-xs">
             <li><Link href="/san-pham" className="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Kho Sản Phẩm &amp; Công Cụ</Link></li>
+            <li><Link href="/cong-cu/300-prompt-ai" className="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors font-bold text-indigo-700 dark:text-cyan-400">⚡ App Web 300 Prompt AI (Tra cứu &amp; Tùy biến)</Link></li>
             <li><Link href="/san-pham?cat=skill" className="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Kỹ Năng &amp; Prompt AI Văn Phòng</Link></li>
             <li><Link href="/san-pham?cat=combo" className="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Combo Video AI &amp; Automation</Link></li>
             <li><Link href="/#nhan-qua-0d" className="hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors">Nhận Bộ Tài Liệu 0đ</Link></li>

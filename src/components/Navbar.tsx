@@ -49,6 +49,7 @@ export default function Navbar() {
   const navLinks = [
     { label: 'Học miễn phí', href: '/#hoc-mien-phi' },
     { label: 'Sản phẩm', href: '/san-pham' },
+    { label: 'Kho 300 Prompt', href: '/cong-cu/300-prompt-ai' },
     { label: 'Blog', href: '/bai-viet' },
     { label: 'Về tôi', href: '/#ve-toi' },
   ];
@@ -95,6 +96,17 @@ export default function Navbar() {
               }`}
             >
               Sản phẩm
+            </Link>
+
+            <Link
+              href="/cong-cu/300-prompt-ai"
+              className={`whitespace-nowrap shrink-0 px-3 py-1.5 rounded-lg text-sm font-bold transition-all ${
+                pathname.startsWith('/cong-cu/300-prompt-ai')
+                  ? 'text-indigo-900 dark:text-indigo-400 bg-indigo-100/90 dark:bg-indigo-500/10 border border-indigo-300 dark:border-indigo-500/30'
+                  : 'text-slate-800 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-white/[0.04]'
+              }`}
+            >
+              Kho 300 Prompt
             </Link>
 
             <Link

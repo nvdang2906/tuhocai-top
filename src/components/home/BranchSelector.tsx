@@ -33,9 +33,9 @@ export const BRANCHES: BranchOption[] = [
     badgeColor: 'bg-blue-500/10 text-blue-600 dark:text-cyan-400 border-blue-500/25',
     title: 'Mình làm văn phòng / cá nhân',
     desc: 'Muốn tự động hóa công việc lặp lại, tăng tốc xử lý email, soạn thảo văn bản và tóm tắt biên bản họp.',
-    giftTitle: '15 Prompt Văn Phòng Khởi Động (Bản Rút Gọn 0đ)',
-    giftDesc: 'Gồm 15 prompt cơ bản giúp bạn thử nghiệm soạn thảo email, xử lý bảng biểu và tóm tắt cuộc họp. (Bản Full 50+ prompt nâng cao có phí 69k bên dưới).',
-    ctaText: 'Nhận Bản Rút Gọn 0đ',
+    giftTitle: '30 Prompt AI Văn Phòng & Quản Trị Thực Chiến (Trích từ Bộ 300 Prompt 0đ)',
+    giftDesc: 'Gồm 30 prompt thực chiến giúp tự động soạn thảo email đối tác, phân tích dữ liệu Excel, lập kế hoạch kinh doanh và tóm tắt cuộc họp.',
+    ctaText: 'Nhận Bộ 30 Prompt Văn Phòng 0đ',
   },
   {
     id: 'creator',
@@ -44,9 +44,9 @@ export const BRANCHES: BranchOption[] = [
     badgeColor: 'bg-amber-500/10 text-amber-500 dark:text-amber-300 border-amber-500/25',
     title: 'Mình làm nội dung / xây kênh',
     desc: 'Sản xuất video ngắn bán hàng, viết kịch bản giữ chân người xem và tạo hình ảnh thương mại bằng AI.',
-    giftTitle: 'Túi quà 30 Prompt FLUX & Kịch bản mẫu (Bản Khởi Động 0đ)',
-    giftDesc: 'Kho 30 prompt tạo ảnh chân dung thương mại và mẫu kịch bản phân cảnh 3s đầu cho video TikTok & Reels.',
-    ctaText: 'Nhận Túi Quà Creator',
+    giftTitle: '30 Prompt Sáng Tạo Video, Hình Ảnh & Kịch Bản Bán Hàng (Trích từ Bộ 300 Prompt 0đ)',
+    giftDesc: 'Kho 30 prompt tạo ảnh thương mại, kịch bản video phân cảnh 3s đầu TikTok & Reels và kịch bản Livestream bán hàng.',
+    ctaText: 'Nhận Bộ 30 Prompt Creator 0đ',
   },
 ];
 

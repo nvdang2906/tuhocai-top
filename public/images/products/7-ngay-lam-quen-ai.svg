@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0d19"/>
+      <stop offset="50%" stop-color="#090a14"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </linearGradient>
+    <linearGradient id="primary-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="badge-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(255, 255, 255, 0.04)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="38%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#10b981" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="600" height="375" fill="url(#bg)"/>
+  <rect width="600" height="375" fill="url(#grid)"/>
+  <circle cx="300" cy="140" r="180" fill="url(#glow)"/>
+
+  <!-- Outer Frame & Border Glow -->
+  <rect x="12" y="12" width="576" height="351" rx="20" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+
+  <!-- Central Tech Icon / Graphic -->
+  <g transform="translate(210, 48)">
+    <!-- Book/Guide Base Card -->
+    <rect x="0" y="0" width="180" height="135" rx="18" fill="#131525" stroke="rgba(99,102,241,0.3)" stroke-width="2"/>
+    <rect x="8" y="8" width="164" height="119" rx="12" fill="#181a2e"/>
+    
+    <!-- Header ribbon inside card -->
+    <rect x="8" y="8" width="164" height="32" rx="12" fill="url(#primary-grad)" opacity="0.9"/>
+    <text x="90" y="29" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">7-DAY AI ROADMAP</text>
+    
+    <!-- 7 Days Grid indicators -->
+    <g transform="translate(20, 52)">
+      <circle cx="15" cy="15" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5"/>
+      <text x="15" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">D1</text>
+
+      <circle cx="45" cy="15" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5"/>
+      <text x="45" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">D2</text>
+
+      <circle cx="75" cy="15" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5"/>
+      <text x="75" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">D3</text>
+
+      <circle cx="105" cy="15" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5"/>
+      <text x="105" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">D4</text>
+
+      <circle cx="135" cy="15" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5"/>
+      <text x="135" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#10b981" text-anchor="middle">D5</text>
+    </g>
+    
+    <g transform="translate(50, 88)">
+      <circle cx="15" cy="15" r="10" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1.5"/>
+      <text x="15" y="19" font-family="monospace" font-size="10" font-weight="bold" fill="#06b6d4" text-anchor="middle">D6</text>
+
+      <circle cx="65" cy="15" r="12" fill="#4f46e5" fill-opacity="0.3" stroke="#4f46e5" stroke-width="2"/>
+      <text x="65" y="19" font-family="monospace" font-size="11" font-weight="bold" fill="#818cf8" text-anchor="middle">★ D7</text>
+    </g>
+  </g>
+
+  <!-- Left/Right Floating Tech Orbits -->
+  <circle cx="110" cy="115" r="28" fill="#131525" stroke="#10b981" stroke-width="1.5"/>
+  <text x="110" y="119" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">🌱</text>
+  <text x="110" y="135" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10b981" text-anchor="middle" font-weight="bold">NEWBIE</text>
+
+  <circle cx="490" cy="115" r="28" fill="#131525" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="490" y="119" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">⚡</text>
+  <text x="490" y="135" font-family="'JetBrains Mono', monospace" font-size="8" fill="#818cf8" text-anchor="middle" font-weight="bold">HANDS-ON</text>
+
+  <path d="M 138 115 L 210 115" stroke="rgba(16,185,129,0.3)" stroke-dasharray="4 4" stroke-width="1.5"/>
+  <path d="M 390 115 L 462 115" stroke="rgba(99,102,241,0.3)" stroke-dasharray="4 4" stroke-width="1.5"/>
+
+  <!-- Bottom Gradient Overlay for text contrast -->
+  <rect y="200" width="600" height="175" fill="url(#bg)" opacity="0.94"/>
+  <path d="M 30 208 L 570 208" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Top Left Badge -->
+  <g transform="translate(30, 26)">
+    <rect width="148" height="26" rx="6" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="12" cy="13" r="3.5" fill="#10b981"/>
+    <text x="24" y="17" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#10b981" letter-spacing="1">QUÀ TẶNG 0Đ</text>
+  </g>
+
+  <!-- Top Right Format Badge -->
+  <g transform="translate(450, 26)">
+    <rect width="120" height="26" rx="6" fill="#6366f1" fill-opacity="0.15" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="60" y="17" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#a5b4fc" text-anchor="middle" letter-spacing="1">DOCX + PDF</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="30" y="246" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    7 NGÀY LÀM QUEN AI CHO NGƯỜI MỚI BẮT ĐẦU
+  </text>
+
+  <text x="30" y="274" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94a3b8">
+    Hợp nhất lý thuyết nền tảng chuẩn mực và 100% bài tập thực hành cầm tay chỉ việc.
+  </text>
+
+  <!-- Footer Specs & Brand -->
+  <g transform="translate(30, 310)">
+    <!-- Tag 1 -->
+    <rect width="105" height="22" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <text x="10" y="15" font-family="'JetBrains Mono', monospace" font-size="10" fill="#cbd5e1" font-weight="bold">✓ 7 Bài Thực Hành</text>
+
+    <!-- Tag 2 -->
+    <rect x="115" width="115" height="22" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <text x="125" y="15" font-family="'JetBrains Mono', monospace" font-size="10" fill="#cbd5e1" font-weight="bold">✓ Prompt Mẫu Chuẩn</text>
+
+    <!-- Tag 3 -->
+    <rect x="240" width="100" height="22" rx="4" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.3)" stroke-width="1"/>
+    <text x="250" y="15" font-family="'JetBrains Mono', monospace" font-size="10" fill="#34d399" font-weight="bold">★ Miễn Phí 0đ</text>
+
+    <!-- Brand Signature -->
+    <text x="540" y="15" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#64748b" text-anchor="end">
+      tuhocai.top
+    </text>
+  </g>
+</svg>

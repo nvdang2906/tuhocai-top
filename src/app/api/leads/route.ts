@@ -41,7 +41,7 @@ export async function POST(req: Request) {
     let downloadUrl = siteSettings.free_resource_download_url || 'https://drive.google.com/drive/folders/1TuhocAI_FreeResources_2026?usp=sharing';
     const lowerResId = (resource_id || '').toLowerCase();
 
-    if (lowerResId.includes('beginner') || lowerResId.includes('moi') || lowerResId.includes('newbie') || lowerResId.includes('lo-trinh')) {
+    if (lowerResId.includes('beginner') || lowerResId.includes('moi') || lowerResId.includes('newbie') || lowerResId.includes('lo-trinh') || lowerResId.includes('7ngay') || lowerResId.includes('7-ngay') || lowerResId.includes('gift')) {
       downloadUrl = siteSettings.free_gift_beginner_url || downloadUrl;
     } else if (lowerResId.includes('office') || lowerResId.includes('van-phong')) {
       downloadUrl = siteSettings.free_gift_office_url || downloadUrl;
@@ -51,7 +51,7 @@ export async function POST(req: Request) {
 
     // If resource_id corresponds to a product in products table, find its download link
     if (resource_id) {
-      const prods = await query<any>('SELECT * FROM products WHERE pid = ? OR id = ? LIMIT 1', [resource_id, resource_id]);
+      const prods = await query<any>('SELECT * FROM products WHERE pid = ? OR slug = ? OR id = ? LIMIT 1', [resource_id, resource_id, resource_id]);
       if (prods.length > 0) {
         downloadUrl = prods[0].download_url || downloadUrl;
         

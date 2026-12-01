@@ -189,13 +189,30 @@ export default function LeadMagnetModal({
               {/* NÚT TẢI XUỐNG TRỰC TIẾP (Google Drive / File) */}
               <a
                 href={result.downloadUrl}
+                download={result.downloadUrl.endsWith('.docx') ? '7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.docx' : undefined}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-600 via-emerald-700 to-teal-700 hover:opacity-90 text-white font-extrabold text-sm shadow-xl shadow-emerald-950/25 transition-all border border-emerald-400/30 active:scale-[0.98]"
               >
                 <Download className="w-5 h-5" />
-                <span>Tải File / Mở Link Google Drive Ngay</span>
+                <span>
+                  {result.downloadUrl.endsWith('.docx')
+                    ? 'Tải File Giáo Trình Word (.docx)'
+                    : 'Tải File / Mở Link Google Drive Ngay'}
+                </span>
               </a>
+
+              {result.downloadUrl.includes('7-ngay-lam-quen-ai') && (
+                <a
+                  href="/downloads/7-ngay-lam-quen-ai-cho-nguoi-moi-bat-dau.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-xl shadow-indigo-950/25 transition-all active:scale-[0.98]"
+                >
+                  <Download className="w-4 h-4" />
+                  <span>Xem & Tải Bản PDF (.pdf)</span>
+                </a>
+              )}
 
               <a
                 href="/dashboard"
